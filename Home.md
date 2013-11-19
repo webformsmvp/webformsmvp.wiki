@@ -20,4 +20,4 @@ Playing nicely with other frameworks:
 * [[Web Forms MVP with DotNetNuke]]
 * [[Web Forms MVP with EPiServer CMS]]
 * [[Web Forms MVP with SharePoint]]
-* [[Web Forms MVP with Umbraco)
+* [[Web Forms MVP with Umbraco]]
