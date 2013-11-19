@@ -1,0 +1,1 @@
+In podcast "[A different way to do ASP.NET WebForms with WebFormsMVP](http://www.hanselminutes.com/default.aspx?showID=220)", Scott Hanselman of [Hanselminutes](http://www.hanselminutes.com) sits down with Tatham Oddie to talk about the Web Forms MVP open source project created by he and Damian Edwards. This is a wonderful starting point.
