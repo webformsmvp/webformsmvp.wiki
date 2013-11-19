@@ -27,4 +27,4 @@ Playing nicely with other frameworks:
 
 There's a growing collection of recorded presentations and podcasts listed here: 
 
-[Watch videos and listen to podcasts](Videos and Podcasts)
+[[Videos and Podcasts]]
