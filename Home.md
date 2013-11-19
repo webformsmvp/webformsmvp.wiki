@@ -21,3 +21,10 @@ Playing nicely with other frameworks:
 * [[Web Forms MVP with EPiServer CMS]]
 * [[Web Forms MVP with SharePoint]]
 * [[Web Forms MVP with Umbraco]]
+
+
+### Videos and Podcasts 
+
+There's a growing collection of recorded presentations and podcasts listed here: 
+
+[Watch videos and listen to podcasts](Videos and Podcasts)
