@@ -5,3 +5,20 @@
 [[Presenter Discovery]] (how we decide which presenters get created for which view instances)
 
 [[Using IOC]]
+
+[Working with Web Forms MVP](http://www.devproconnections.com/article/aspnet2/Working-with-WebFormsMvp.aspx)
+
+[WebForms MVP Contrib](http://www.aaron-powell.com/webforms-mvp-contrib)
+
+[A simple example of Web Forms MVP Cross Presenter Messaging](http://www.ronaldwidha.net/2010/05/31/a-simple-example-of-the-webformsmvp-cross-presenter-messaging/) (with screencast)
+
+[Testing Messaging Within a Presenter](http://www.aaron-powell.com/testing-messaging-within-a-presenter)
+
+[Writing Presenters with F#](http://www.aaron-powell.com/writing-presenters-with-fsharp)
+
+Playing nicely with other frameworks:
+* [[Web Forms MVP + DotNetNuke]]
+* [[Web Forms MVP + EPiServer CMS]]
+* [[Web Forms MVP + SharePoint]]
+
+[Unit Testing with Umbraco](http://www.aaron-powell.com/unit-testing-with-umbraco)
