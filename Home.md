@@ -20,5 +20,4 @@ Playing nicely with other frameworks:
 * [[Web Forms MVP with DotNetNuke]]
 * [[Web Forms MVP with EPiServer CMS]]
 * [[Web Forms MVP with SharePoint]]
-
-[Unit Testing with Umbraco](http://www.aaron-powell.com/unit-testing-with-umbraco)
+* [[Web Forms MVP with Umbraco)
