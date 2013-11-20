@@ -1,3 +1,7 @@
+### The Project
+
+[[Governance Model]]
+
 ### Articles
 
 [[Getting Started]]
