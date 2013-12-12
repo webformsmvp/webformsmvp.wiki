@@ -20,7 +20,7 @@ How to become one: At the discretion of the project lead, typically subsequent t
 
 Contributors are community members who contribute bug fixes to the project.
 
-NOTE: before a contributor's first significant patch is put into the repository they must sign a Contributor License Agreement or an assignment agreement. The patch can be submitted and discussed but it can't actually be committed to the repository without the appropriate paperwork in place.
+NOTE: before a contributor's first significant patch is put into the repository they must sign a Contributor License Agreement or an assignment agreement. The patch can be submitted and discussed but it can't actually be committed to the repository without the appropriate paperwork in place. The CLA process is managed as per http://www.outercurve.org/Resources/DevelopmentPractices#agreements
 
 How to become one: Submit a bug fix via pull request to the main repository at [https://github.com/webformsmvp/webformsmvp](https://github.com/webformsmvp/webformsmvp)
 
