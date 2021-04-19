@@ -1,3 +1,7 @@
+Web Forms MVP is a small .NET library for bringing MVC-like structure to an
+ASP.NET Web Forms website. Web Forms MVP is useful for transitioning complex Web
+Forms sites through to ASP.NET MVC.
+
 ### The Project
 
 [[Governance Model]]
