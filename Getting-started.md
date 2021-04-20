@@ -37,6 +37,8 @@ the result of that invocation to the View in a Model. This other class isn't a
 Controller though, because it doesn't orchestrate the sequence of actions;
 instead, we call this class the Presenter.
 
+![Communication diagram comparing MVC, Web Forms and Web Forms MVP](https://user-images.githubusercontent.com/773389/115446148-e197ff00-a26a-11eb-9fd8-31e7330f328a.png)
+
 Web Forms MVP brings a Model-View-Presenter structure to ASP.NET Web Forms.
 
 ## In detail
